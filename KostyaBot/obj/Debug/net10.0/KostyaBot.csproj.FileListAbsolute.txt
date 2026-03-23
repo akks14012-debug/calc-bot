@@ -1,0 +1,17 @@
+E:\VSProjects\KostyaBot\KostyaBot\bin\Debug\net10.0\KostyaBot.exe
+E:\VSProjects\KostyaBot\KostyaBot\bin\Debug\net10.0\KostyaBot.deps.json
+E:\VSProjects\KostyaBot\KostyaBot\bin\Debug\net10.0\KostyaBot.runtimeconfig.json
+E:\VSProjects\KostyaBot\KostyaBot\bin\Debug\net10.0\KostyaBot.dll
+E:\VSProjects\KostyaBot\KostyaBot\bin\Debug\net10.0\KostyaBot.pdb
+E:\VSProjects\KostyaBot\KostyaBot\bin\Debug\net10.0\Telegram.Bot.dll
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\KostyaBot.csproj.AssemblyReference.cache
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\KostyaBot.GeneratedMSBuildEditorConfig.editorconfig
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\KostyaBot.AssemblyInfoInputs.cache
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\KostyaBot.AssemblyInfo.cs
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\KostyaBot.csproj.CoreCompileInputs.cache
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\KostyaBot.csproj.Up2Date
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\KostyaBot.dll
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\refint\KostyaBot.dll
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\KostyaBot.pdb
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\KostyaBot.genruntimeconfig.cache
+E:\VSProjects\KostyaBot\KostyaBot\obj\Debug\net10.0\ref\KostyaBot.dll
